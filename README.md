@@ -13,7 +13,7 @@ Sessions led by [Timothy Kam](https://phantomachine.github.io)
   * **READ**: Chapter 2, [**Jones**](https://search.lib.keio.ac.jp/permalink/81SOKEI_KEIO/dh0sjj/alma9926976244104034)
   * Introduction to measurement
   * Why is it important
-  * [Slides](Measurement)
+  * [Slides](01-Measurement)
 
 ## Nov 10 : Lecture ~ Measurement II: Heterogeneous Products and Inflation
 
@@ -21,7 +21,7 @@ Sessions led by [Timothy Kam](https://phantomachine.github.io)
   * How to Build a Useful Scalar Indicator (Real GDP)?
   * Measurement Biases and Issues
   * A Solution to Minimize Biases - Fisher Index (The Modern Chain Volume Measure/Index)
-  * [Slides (continuation)](Measurement)
+  * [Slides (continuation)](01-Measurement)
 
 ## Nov 17 : Practical Workouts ~ Measurement
 
@@ -36,11 +36,11 @@ Sessions led by [Timothy Kam](https://phantomachine.github.io)
   * Tooling Up: A basic introduction to Jupyter Notebooks for Data Analysis
   * Practical:
     * A code-based generalization of tasks from Nov 17 material on GDP and inflation
-    * [Source Files](fisher)
+    * [Source Files](03-Fisher-CVM-demo)
 
 ## Dec 8: Workshop and Practical Data Workouts II
 
   * Tooling Up: Using APIs and Jupyter Notebooks to Organize, Visualize and Analyze Data
   * Practical:
     * Unemployment and Job Vacancies over the Business Cycle
-    * [Source files](Unemployment-vacancies)
+    * [Source files](04-Unemployment-vacancies)
